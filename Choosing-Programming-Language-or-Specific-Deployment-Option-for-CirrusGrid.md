@@ -16,4 +16,8 @@ Click on the tab with the required programming language (_Java, PHP, Node.js, Py
 
 **3.** Also, it is recommended to select the preferred region (if available) before proceeding further.
 
-![](https://www.qloud.my/wp-content/uploads/2020/06/setup-cg-guide-6.png)<p>&nbsp;</p>
+![](https://www.qloud.my/wp-content/uploads/2020/06/setup-cg-guide-6.png)
+
+If you need more information, you may contact support at https://www.qloud.my/contact-us/
+
+Source: https://www.qloud.my/setting-up-environment-with-cirrusgrid-multi-cloud-paas/
