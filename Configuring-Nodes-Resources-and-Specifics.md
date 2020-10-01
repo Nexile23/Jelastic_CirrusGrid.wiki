@@ -35,3 +35,7 @@ The list may vary depending on the particular stack and account permissions:
 * **CMD / Entry Point** - configure containers' Entry Point and Run Command
 
 ![](https://www.qloud.my/wp-content/uploads/2020/06/setup-cg-guide-14.png)
+
+If you need more information, you may contact support at https://www.qloud.my/contact-us/
+
+Source: https://www.qloud.my/setting-up-environment-with-cirrusgrid-multi-cloud-paas/
