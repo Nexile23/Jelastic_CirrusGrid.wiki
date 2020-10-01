@@ -34,3 +34,7 @@ That’s all! In a few minutes, your new environment will appear on the dashboar
 Now, you are ready for application deployment and further use of your cloud environment.
 
 Get maximum flexibility, ease-of-use, and scalability while hosting your cloud environments with CirrusGrid PaaS.
+
+If you need more information, you may contact support at https://www.qloud.my/contact-us/
+
+Source: https://www.qloud.my/setting-up-environment-with-cirrusgrid-multi-cloud-paas/
